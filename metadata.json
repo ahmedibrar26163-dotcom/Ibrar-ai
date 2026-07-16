@@ -1,0 +1,6 @@
+{
+  "name": "IBRAR AI",
+  "description": "Premium black and green themed AI assistant with a witty, funny, and confident personality.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
